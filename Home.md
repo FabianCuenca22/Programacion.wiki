@@ -1,7 +1,8 @@
 DataGridView
+
 El control DataGridView reemplaza y agrega funcionalidad al control DataGrid; sin embargo, el control DataGrid se conserva a efectos de compatibilidad con versiones anteriores y uso futuro, en su caso. Para obtener más información, consulte Differences Between the Windows Forms DataGridView and DataGrid Controls (Diferencias entre los controles DataGridView y DataGrid de formularios Windows Forms).
 
-Baese de Datos
+Base de Datos
 
 Se llama base de datos, o también banco de datos, a un conjunto de información perteneciente a un mismo contexto, ordenada de modo sistemático para su posterior recuperación, análisis y/o transmisión. Existen actualmente muchas formas de bases de datos, que van desde una biblioteca hasta los vastos conjuntos de datos de usuarios de una empresa de telecomunicaciones.
 
